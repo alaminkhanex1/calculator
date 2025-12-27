@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Calculator</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="calculator">
+
+  <!-- TOP BAR -->
+  <div class="topbar">
+    <button id="historyBtn">🕘</button>
+    <button id="settingsBtn">⚙️</button>
+  </div>
+
+  <!-- DISPLAY -->
+  <div class="display">
+    <div class="big" id="expressionDisplay"></div>
+    <div class="small" id="previewDisplay"></div>
+  </div>
+
+  <!-- MEMORY -->
+  <div class="memory">
+    <button>MC</button>
+    <button>M+</button>
+    <button>M-</button>
+    <button>MR</button>
+  </div>
+
+  <!-- KEYS -->
+  <div class="keys">
+    <button onclick="clearAll()">C</button>
+    <button onclick="pressOperator('/')">÷</button>
+    <button onclick="pressOperator('*')">×</button>
+    <button onclick="backspace()">⌫</button>
+
+    <button onclick="pressNumber('7')">7</button>
+    <button onclick="pressNumber('8')">8</button>
+    <button onclick="pressNumber('9')">9</button>
+    <button onclick="pressOperator('-')">−</button>
+
+    <button onclick="pressNumber('4')">4</button>
+    <button onclick="pressNumber('5')">5</button>
+    <button onclick="pressNumber('6')">6</button>
+    <button onclick="pressOperator('+')">+</button>
+
+    <button onclick="pressNumber('1')">1</button>
+    <button onclick="pressNumber('2')">2</button>
+    <button onclick="pressNumber('3')">3</button>
+    <button class="equal" onclick="calculate()">=</button>
+
+    <button onclick="pressOperator('%')">%</button>
+    <button onclick="pressNumber('0')">0</button>
+    <button onclick="pressNumber('.')">.</button>
+  </div>
+</div>
+
+<!-- SETTINGS -->
+<div class="panel" id="settingsPanel">
+  <div class="panel-box">
+    <h3>Settings</h3>
+    <label>
+      <input type="checkbox" id="hiddenEnable">
+      Enable Hidden Add
+    </label>
+    <input type="number" id="hiddenValue" placeholder="Hidden value">
+    <button onclick="closeSettings()">Close</button>
+  </div>
+</div>
+
+<!-- HISTORY -->
+<div class="panel" id="historyPanel">
+  <div class="panel-box">
+    <h3>History</h3>
+    <div id="historyList"></div>
+    <button onclick="clearHistory()">Clear</button>
+    <button onclick="closeHistory()">Close</button>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

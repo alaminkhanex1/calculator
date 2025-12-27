@@ -1,0 +1,129 @@
+body{
+  margin:0;
+  background:#000;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  height:100vh;
+  font-family:Arial, sans-serif;
+  color:white;
+}
+
+.calculator{
+  width:360px;
+  background:#0d0d0d;
+  border-radius:24px;
+  padding:16px;
+}
+
+.topbar{
+  display:flex;
+  justify-content:space-between;
+}
+
+.topbar button{
+  background:none;
+  border:none;
+  color:#aaa;
+  font-size:18px;
+}
+
+.display{
+  min-height:120px;
+  text-align:right;
+  margin-top:10px;
+}
+
+.big{
+  font-size:36px;
+}
+
+.small{
+  font-size:18px;
+  color:#888;
+  margin-top:6px;
+}
+
+.memory{
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:8px;
+  margin:10px 0;
+}
+
+.memory button{
+  background:#1c1c1c;
+  border:none;
+  padding:10px;
+  color:#aaa;
+  border-radius:10px;
+}
+
+.keys{
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:10px;
+}
+
+.keys button{
+  height:60px;
+  background:#1e1e1e;
+  border:none;
+  color:white;
+  font-size:18px;
+  border-radius:14px;
+}
+
+.equal{
+  grid-row:span 2;
+  background:#2f6bff !important;
+}
+
+.panel{
+  position:fixed;
+  inset:0;
+  background:rgba(0,0,0,0.5);
+  display:none;
+  justify-content:center;
+  align-items:center;
+}
+
+.panel-box{
+  background:#111;
+  padding:20px;
+  border-radius:12px;
+  width:280px;
+}
+
+.panel-box input{
+  width:100%;
+  padding:8px;
+  margin:8px 0;
+  background:#222;
+  border:none;
+  color:white;
+}
+.keys{
+  display:grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap:10px;
+}
+
+.keys button{
+  height:60px;
+  background:#1e1e1e;
+  border:none;
+  color:white;
+  font-size:18px;
+  border-radius:14px;
+}
+
+/* ✅ PROPER = BUTTON */
+.equal-btn{
+  grid-column: 4;
+  grid-row: 4 / span 2;   /* 👈 2 rows height */
+  height: 100%;           /* 👈 full height */
+  background:#2f6bff;
+  border-radius:16px;
+  font-size:22px;
+}
